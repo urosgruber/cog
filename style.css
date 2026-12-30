@@ -1,0 +1,93 @@
+/* Cog's own colours, so the pages look like the app. */
+:root {
+  --cream: #f4f2ed;
+  --card: #ffffff;
+  --ink: #14120f;
+  --ink-soft: #5e5a52;
+  --ink-faint: #6f6a61;
+  --green: #0e6e63;
+  --divider: #e0dbd1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --cream: #0d1110;
+    --card: #161b1a;
+    --ink: #f3f2ef;
+    --ink-soft: #a2aaa7;
+    --ink-faint: #8c9592;
+    --green: #3fcdbb;
+    --divider: #2a3230;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 20px 80px;
+  background: var(--cream);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Avenir Next", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main { max-width: 680px; margin: 0 auto; }
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 36px 0 8px;
+}
+
+header img { width: 38px; height: 38px; border-radius: 9px; }
+
+header a {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.2px;
+}
+
+h1 { font-size: 34px; line-height: 1.2; letter-spacing: -0.5px; margin: 28px 0 6px; }
+h2 { font-size: 21px; margin: 34px 0 8px; letter-spacing: -0.2px; }
+h3 { font-size: 17px; margin: 26px 0 4px; }
+h3 + p { margin-top: 0; }
+
+.lede { font-size: 19px; color: var(--ink-soft); margin-top: 0; }
+
+p, li { color: var(--ink-soft); }
+strong { color: var(--ink); font-weight: 600; }
+
+a { color: var(--green); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--divider);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 22px 0;
+}
+
+.card h2 { margin-top: 0; }
+
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 26px 0; }
+.shots img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--divider); }
+@media (max-width: 480px) { .shots { gap: 8px; } .shots img { border-radius: 10px; } }
+
+ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+
+.stamp { font-size: 14px; color: var(--ink-faint); }
+
+footer {
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 1px solid var(--divider);
+  font-size: 14px;
+  color: var(--ink-faint);
+}
+
+footer a { color: var(--ink-faint); margin-right: 18px; }
